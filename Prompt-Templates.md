@@ -1,0 +1,1 @@
+A page where templates for different prompts will be added
