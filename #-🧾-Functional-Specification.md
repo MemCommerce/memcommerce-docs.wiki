@@ -87,7 +87,7 @@ This document outlines the core business use cases and functionalities for the d
 
 ---
 
-## 🧰 Technical Considerations (Overview)
+## 🧰 Technical Considerations (Overview) TBD with Damyan
 - Frontend: React, Tailwind, TypeScript
 - Backend: Python (FastAPI / Django), PostgreSQL
 - AI Layer: OpenAI API or Hugging Face models
