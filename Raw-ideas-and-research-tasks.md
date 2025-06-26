@@ -2,6 +2,8 @@
 
 ## AI Search
 
+### Google
+
 Since I have 1000 USD credits in Google Cloud Platform for GenAI activities, we can improve the search functionality of the products.
 Here is what Gemini said about that:
 
@@ -21,3 +23,7 @@ Here is what Gemini said about that:
 > Getting Started with AI Search (using your GCP credits):
 
 > Within the GenAI App Builder, you can create a new "Search" app. You'll point it to your product catalog (which can be in Google Cloud Storage, BigQuery, or on your website). GenAI App Builder will then index your products and create a powerful, AI-driven search engine that you can integrate into your e-commerce platform.
+
+### Redis
+
+Interesting video about AI Search with Redis and Azure - https://www.youtube.com/watch?v=zfpfyoKkTtU&t=1714s
