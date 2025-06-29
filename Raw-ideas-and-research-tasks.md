@@ -1,5 +1,11 @@
 # Here we will write all raw ideas and areas for research
 
+## Research
+
+* How exactly product variants are handled in other e-commerce platforms?
+* When user select a color for a product, is the size changing? What if is missing? And vice versa - for example
+the user select other size, does the color changes?
+
 ## AI Search
 
 ### Google
