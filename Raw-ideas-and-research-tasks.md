@@ -1,5 +1,13 @@
 # Here we will write all raw ideas and areas for research
 
+## E-commerce architecture sources
+
+* [Medusa](https://github.com/medusajs/medusa) - open source project to build e-commerce apps
+* [Vendure](https://github.com/vendure-ecommerce/vendure)
+* [Saleor](https://github.com/saleor/saleor) - open source project written in Python
+* [Saleor React](https://github.com/saleor/storefront) - storefront written in React
+
+
 ## Research
 
 * How exactly product variants are handled in other e-commerce platforms?
