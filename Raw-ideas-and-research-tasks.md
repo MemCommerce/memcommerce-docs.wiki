@@ -41,3 +41,7 @@ Here is what Gemini said about that:
 ### Redis
 
 Interesting video about AI Search with Redis and Azure - https://www.youtube.com/watch?v=zfpfyoKkTtU&t=1714s
+
+## Personalized suggestions
+
+We have to implement functionality to track the user behavior and to make suggestions based on his behavior. 
