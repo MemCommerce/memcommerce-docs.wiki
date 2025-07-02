@@ -34,7 +34,7 @@ This document outlines the core business use cases and functionalities for the d
 - Update order status (pending, shipped, canceled, refunded)
 - Generate invoices and packing slips
 - Track fulfillment history and shipment info
-- AI Agent: Fraud detection for suspicious orders
+
 
 #### b. Customer Management
 - View customer profiles and order history
@@ -42,6 +42,8 @@ This document outlines the core business use cases and functionalities for the d
 - Tag customers and track communication history
 - AI Agent: Generate customer summary or satisfaction score
 
+#### c. Fraud detection
+- AI Agent: Fraud detection for suspicious orders
 ---
 
 ### 3. 🗃️ Inventory Management
