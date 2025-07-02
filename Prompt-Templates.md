@@ -14,13 +14,13 @@ Generate a **unique, high-converting, SEO-optimized product description** for th
 - **Product Name**: [Product Name]
 - **Product Image URL (optional)**: [Image URL]
 - **Primary Keyword**: [Main search keyword]
-- **Secondary Keywords**: [Related/LSI keywords]
-- **Target Audience**: [e.g., gamers, new moms, DIYers]
+- **Secondary Keywords(optional)**: [Related/LSI keywords]
+- **Target Audience(optional)**: [e.g., gamers, new moms, DIYers]
 
 ### Descriptive Attributes (Optional but Strongly Recommended):
 - **Product Category**: [e.g., yoga mat, bluetooth speaker]
-- **Top 3–5 Benefits or Features**: [List them]
-- **Tone of Voice**: [friendly | emotional | informative | premium | witty]
+- **Top 3–5 Benefits or Features(optional)**: [List them]
+- **Tone of Voice(optional)**: [friendly | emotional | informative | premium | witty]
 
 ---
 
