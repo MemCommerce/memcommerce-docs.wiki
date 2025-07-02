@@ -62,44 +62,30 @@ This document outlines the core business use cases and functionalities for the d
 - Set up loyalty/reward programs
 - AI Agent: Recommend promotions for specific customer segments
 
-#### а. Hidden Promotion & Competitor Insights Module
-### 1.Purpose:
+# Hidden Promotion & Competitor Insights Module
 
+## Purpose
 The feature aims to enable the business to launch targeted promotional campaigns that are not publicly visible to all customers (e.g., accessible only via direct link, unique code, or specific conditions), while simultaneously monitoring and analyzing competitors' pricing and promotional activities.
 
-### 2. Functional Requirements:
-2.1. Hidden Promotion Capabilities:
+## Functional Requirements
 
-    -Ability to create promotional offers that are excluded from the main promotions page and regular navigation.
+### Hidden Promotion Capabilities
+- Ability to create promotional offers that are excluded from the main promotions page and regular navigation
+- Support for unique URLs or promo codes that trigger hidden promotions
+- Visibility control settings (e.g., only for logged-in users, selected customer segments, geo-restrictions)
+- Promotional analytics: Track usage, conversions, and customer behavior on hidden promotions
 
-    -Support for unique URLs or promo codes that trigger hidden promotions.
+### Competitor Monitoring
+- Integration with third-party tools or internal crawlers to track competitor websites for changes in:
+  - Pricing
+  - Promotions
+  - Product availability
+- Dashboard showing price comparisons, trends, and alerts for sudden changes
+- Historical data storage for competitive analysis over time
 
-    -Visibility control settings (e.g., only for logged-in users, selected customer segments, geo-restrictions).
-
-    -Promotional analytics: Track usage, conversions, and customer behavior on hidden promotions.
-
-2.3. Competitor Monitoring:
-
-    -Integration with third-party tools or internal crawlers to track competitor websites for changes in:
-
-        -Pricing
-
-        -Promotions
-
-        -Product availability
-
-    -Dashboard showing price comparisons, trends, and alerts for sudden changes.
-
-    -Historical data storage for competitive analysis over time.
-
-### 3.Non-Functional Requirements:
-
-    -Must comply with GDPR and relevant data privacy regulations when scraping or storing competitor information.
-
-    -The system should support concurrent monitoring of at least 10 competitor domains.
-
-    -Response time for hidden promotion activation should be under 2 seconds.
-
+## Non-Functional Requirements
+- Must comply with GDPR and relevant data privacy regulations when scraping or storing competitor information
+- Response time for hidden promotion activation should be under 2 seconds
 
 
 ---
