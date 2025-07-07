@@ -1,22 +1,26 @@
 # Define steps for return workflow
 
-1. Initialization of the conversation
+## Initialization of the conversation
 
 In this step the AI have to be nice and helpful.
 
-2. User says that he wants to return something
+## User says that he wants to return something
 
 In this step the AI have to understand what exactly the user wants to return or to provide information about the terms of returns. 
 
-3. AI checks is the information correct
+## AI checks is the information correct
 
 AI have to check is the information from the user correct - are the products as described from the user. If they are not, to fix that with the customer. In parallel or after that to check is there already return created for the same product or products.
 
-4. AI checks is the return period expired
+### Functional problems 
+
+1. How exactly to provide data to the LLM?
+
+## AI checks is the return period expired
 
 In Bulgaria for example there are 14 days period, when a customer can return products, which he ordered online. Let's say in this case we will add 6 more days grant from the store. The AI have to determine - if there are not 14, to say that this is by law, if there are 20, to say store grant period and if there are more than 20 days, to say that he needs manager approval.
 
-5. Creates return 
+## Creates return 
 
 AI creates return via the MCP 
 
