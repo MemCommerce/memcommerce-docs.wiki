@@ -1,3 +1,7 @@
+## Products assistant
+
+Guide the customer through the portfolio of the e commerce, sell something to the customer, offer something which he can like.
+
 ## Return workflow
 
 In this flow the customer can create a return using AI chatbot.
