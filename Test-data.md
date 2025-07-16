@@ -1,0 +1,1 @@
+# In this page we will provide information about example/test data for the e-commerce shop
