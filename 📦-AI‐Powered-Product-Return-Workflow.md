@@ -20,6 +20,10 @@ AI have to check is the information from the user correct - are the products as 
 
 In Bulgaria for example there are 14 days period, when a customer can return products, which he ordered online. Let's say in this case we will add 6 more days grant from the store. The AI have to determine - if there are not 14, to say that this is by law, if there are 20, to say store grant period and if there are more than 20 days, to say that he needs manager approval.
 
+### Business problems
+
+Let's say some brand have specific rules for return, other have different. Maybe it would be good idea to add some information about specific brands - for example brand A have return period 20 days, brand B have return period 0 days (if it is underwear or something like that). Different warranty claims and etc.
+
 ## Creates return 
 
 AI creates return via the MCP 
