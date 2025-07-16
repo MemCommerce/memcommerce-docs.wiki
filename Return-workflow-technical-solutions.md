@@ -5,3 +5,4 @@
 - Google Vertex AI Agents
 - Azure AI Foundry
 - Pydantic AI
+- LliamaIndex
