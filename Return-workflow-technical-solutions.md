@@ -6,3 +6,7 @@
 - Azure AI Foundry
 - Pydantic AI
 - LliamaIndex
+
+# Models - which models we can use and their evaluation
+
+# Memory and RAG
