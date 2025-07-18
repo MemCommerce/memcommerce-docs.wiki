@@ -24,6 +24,15 @@ brand
 ## Product variants
 
 Same as products - add them as CSV files.
+[ecommerce_clothing_shoes_18.07.2025.csv](https://github.com/user-attachments/files/21312706/ecommerce_clothing_shoes_18.07.2025.csv)
 
 
 Fields:
+product id,
+name,
+brand,
+description,
+category_name,
+size,
+color,
+price
