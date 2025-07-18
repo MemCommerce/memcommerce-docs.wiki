@@ -12,10 +12,14 @@ Here we have to add example/test brands with their terms and conditions. Terms a
 When the data is ready, it is good to be stored as CSV files in this repo, ready to be added to a database.
 
 ## Products of brands
-[brands.csv](https://github.com/user-attachments/files/21312410/brands.csv)
 
 Write example data for the products - again store in CSV files would be good.
+
+[brands.csv](https://github.com/user-attachments/files/21312410/brands.csv)
+
 
 ## Product variants
 
 Same as products - add them as CSV files.
+
+[ecommerce_clothing_shoes_18.07.2025.csv](https://github.com/user-attachments/files/21312613/ecommerce_clothing_shoes_18.07.2025.csv)
