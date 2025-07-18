@@ -17,6 +17,9 @@ Write example data for the products - again store in CSV files would be good.
 
 [brands.csv](https://github.com/user-attachments/files/21312410/brands.csv)
 
+Fields: 
+brand_id, 
+brand
 
 ## Product variants
 
