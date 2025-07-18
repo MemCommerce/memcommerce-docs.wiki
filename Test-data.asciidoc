@@ -25,4 +25,5 @@ brand
 
 Same as products - add them as CSV files.
 
-[ecommerce_clothing_shoes_18.07.2025.csv](https://github.com/user-attachments/files/21312613/ecommerce_clothing_shoes_18.07.2025.csv)
+
+Fields:
