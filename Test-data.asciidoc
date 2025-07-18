@@ -11,6 +11,16 @@ Here we have to add example/test brands with their terms and conditions. Terms a
 
 When the data is ready, it is good to be stored as CSV files in this repo, ready to be added to a database.
 
+Fields: 
+brand_id,
+Brand Name,
+Return Policy,
+Warranty Policy,
+Shipping Rules,
+Exceptions
+
+[brands_terms_conditions.csv](https://github.com/user-attachments/files/21312976/brands_terms_conditions.csv)
+
 ## Products of brands
 
 Write example data for the products - again store in CSV files would be good.
