@@ -6,6 +6,7 @@
 - Azure AI Foundry
 - Pydantic AI
 - LliamaIndex
+- n8n
 
 # Models - which models we can use and their evaluation
 
