@@ -28,3 +28,14 @@ Building on the previous findings, I aimed to optimize token usage by providing 
 * **Result:** With this refined, targeted approach, the total token usage for the exact same prompt was **2,501 tokens** using the `gpt-4o-2024-08-06` model.
 
 This latest experiment highlights that **intelligently providing only the necessary context** via a highly targeted data retrieval method (like a dictionary lookup) can lead to a **substantial reduction in token consumption**. This is a significant improvement, moving from broad data dumps to precise, on-demand information delivery to the LLM.
+
+## Applicability of RAG with pgvector for Warranty Use Case
+While experimenting with pgvector for retrieval-augmented generation (RAG), I concluded that this approach is not optimal for the current product domain — clothing (e.g., AuraLite T-shirts). In such cases, warranty data is short and brand-specific, and simple key-based retrieval (e.g., a Python dictionary or direct database filtering by brand) is significantly more efficient, both computationally and in terms of token usage.
+
+However, RAG using vector embeddings might become valuable in future cases where:
+
+Warranty documents are long and unstructured (e.g., for electronics, appliances, or industrial machinery).
+
+There’s a need to semantically search across multiple sections of rich, nuanced documentation.
+
+For now, the overhead of vector search for simple lookups like T-shirt warranties is not justified.
