@@ -1,3 +1,5 @@
+# Overview
+
 ## Sentiment analysis and auto categorization
 
 When a product receive a review, the AI have to analyze the sentiment - is it positive, neutral, negative and to tag the product review
@@ -19,3 +21,8 @@ We can implement functionality, which points the user to make a review - even AI
 ## Negative review handling
 
 When a product receive negative review, definitely the AI have to act. First step is to apologize and take action. To determine what is the problem - via email or if the review is given my chat - to determine via the conversation. Next step is to offer somethin , depending on the problem. Here we have a lot of work and investigation.
+
+# Flow charts
+
+![review ai flows](https://github.com/user-attachments/assets/a1eb1209-c78e-43b4-bdf5-63efc55d7c1c)
+
